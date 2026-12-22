@@ -1,0 +1,42 @@
+{
+  "args": {
+    "target_name": "3RRQ_single",
+    "binder_name": "minibinder",
+    "target_sequence": null,
+    "binder_sequence": null,
+    "is_antibody": "auto",
+    "seed": 0,
+    "batch_size": 1,
+    "target_hotspot_ids": null,
+    "no_hotspots": false,
+    "epitope_contact_distance": 12.0,
+    "steps": 5,
+    "epitope_weight": null,
+    "hero_critics": null,
+    "no_patch_a": false,
+    "online": false,
+    "no_monitor": false,
+    "output_dir": "/home/taoyr/projects/dplm-hallucination/fusion/outputs",
+    "tag": "smoke"
+  },
+  "default_mode": {
+    "optimizer": "pgd",
+    "inter_loss_mode": "auto -> hotspot_neighborhood (热点任务)",
+    "fold_rescue_schedule": "auto -> True (热点任务)",
+    "hotspots": [
+      "A:S29",
+      "A:P99"
+    ]
+  },
+  "recipe_source": "refrepos/esmfold2-hallucination/run_stage1.py 本地配方 (HF offline + hero 限 1 + Patch A); 引擎文件零改动, 监控经 halluc_monitor.install_hooks 运行时挂接",
+  "engine": {
+    "path": "/home/taoyr/projects/dplm-hallucination/refrepos/esmfold2-hallucination",
+    "source_repo": "/home/taoyr/projects/pipeline",
+    "source_commit": "fd2cd23",
+    "md5": {
+      "esmcp/binder_design.py": "91fdb7aebe802fbf48de3c0280c7cbe0",
+      "ipsae.py": "545a1f7ad34f60a53d4f3086f6c177d0"
+    }
+  },
+  "elapsed_s": 71.00236797332764
+}

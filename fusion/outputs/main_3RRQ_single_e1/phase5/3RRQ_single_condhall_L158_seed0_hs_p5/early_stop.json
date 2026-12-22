@@ -1,0 +1,311 @@
+{
+  "config": {
+    "keys": [
+      "intra_contact_loss",
+      "inter_contact_loss"
+    ],
+    "window": 5,
+    "rel_delta": 0.05,
+    "abs_delta": null,
+    "patience": 2,
+    "min_steps": 30
+  },
+  "enabled": true,
+  "stopped_early": true,
+  "stop_reason": {
+    "step": 39,
+    "deltas": {
+      "intra_contact_loss": {
+        "abs": 0.013756,
+        "rel": 0.008426
+      },
+      "inter_contact_loss": {
+        "abs": -0.031942,
+        "rel": -0.019739
+      }
+    },
+    "streak": 2
+  },
+  "n_steps_executed": 39,
+  "decisions": [
+    {
+      "step": 1,
+      "checked": false
+    },
+    {
+      "step": 2,
+      "checked": false
+    },
+    {
+      "step": 3,
+      "checked": false
+    },
+    {
+      "step": 4,
+      "checked": false
+    },
+    {
+      "step": 5,
+      "checked": false
+    },
+    {
+      "step": 6,
+      "checked": false
+    },
+    {
+      "step": 7,
+      "checked": false
+    },
+    {
+      "step": 8,
+      "checked": false
+    },
+    {
+      "step": 9,
+      "checked": false
+    },
+    {
+      "step": 10,
+      "checked": false
+    },
+    {
+      "step": 11,
+      "checked": false
+    },
+    {
+      "step": 12,
+      "checked": false
+    },
+    {
+      "step": 13,
+      "checked": false
+    },
+    {
+      "step": 14,
+      "checked": false
+    },
+    {
+      "step": 15,
+      "checked": false
+    },
+    {
+      "step": 16,
+      "checked": false
+    },
+    {
+      "step": 17,
+      "checked": false
+    },
+    {
+      "step": 18,
+      "checked": false
+    },
+    {
+      "step": 19,
+      "checked": false
+    },
+    {
+      "step": 20,
+      "checked": false
+    },
+    {
+      "step": 21,
+      "checked": false
+    },
+    {
+      "step": 22,
+      "checked": false
+    },
+    {
+      "step": 23,
+      "checked": false
+    },
+    {
+      "step": 24,
+      "checked": false
+    },
+    {
+      "step": 25,
+      "checked": false
+    },
+    {
+      "step": 26,
+      "checked": false
+    },
+    {
+      "step": 27,
+      "checked": false
+    },
+    {
+      "step": 28,
+      "checked": false
+    },
+    {
+      "step": 29,
+      "checked": false
+    },
+    {
+      "step": 30,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": -0.025858,
+          "rel": -0.015484
+        },
+        "inter_contact_loss": {
+          "abs": 0.045542,
+          "rel": 0.024148
+        }
+      },
+      "stable": true,
+      "streak": 1
+    },
+    {
+      "step": 31,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": -0.09219,
+          "rel": -0.054591
+        },
+        "inter_contact_loss": {
+          "abs": -0.63499,
+          "rel": -0.282474
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 32,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": -0.057817,
+          "rel": -0.034603
+        },
+        "inter_contact_loss": {
+          "abs": -0.639467,
+          "rel": -0.284438
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 33,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": -0.048131,
+          "rel": -0.028608
+        },
+        "inter_contact_loss": {
+          "abs": -0.683344,
+          "rel": -0.299704
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 34,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": -0.035908,
+          "rel": -0.021522
+        },
+        "inter_contact_loss": {
+          "abs": -0.302239,
+          "rel": -0.157382
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 35,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": 0.012472,
+          "rel": 0.007586
+        },
+        "inter_contact_loss": {
+          "abs": -0.32506,
+          "rel": -0.168295
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 36,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": 0.053416,
+          "rel": 0.033457
+        },
+        "inter_contact_loss": {
+          "abs": -0.013402,
+          "rel": -0.008309
+        }
+      },
+      "stable": true,
+      "streak": 1
+    },
+    {
+      "step": 37,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": 0.084742,
+          "rel": 0.052534
+        },
+        "inter_contact_loss": {
+          "abs": 0.040943,
+          "rel": 0.025451
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 38,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": 0.030784,
+          "rel": 0.018836
+        },
+        "inter_contact_loss": {
+          "abs": 0.026664,
+          "rel": 0.016699
+        }
+      },
+      "stable": true,
+      "streak": 1
+    },
+    {
+      "step": 39,
+      "checked": true,
+      "deltas": {
+        "intra_contact_loss": {
+          "abs": 0.013756,
+          "rel": 0.008426
+        },
+        "inter_contact_loss": {
+          "abs": -0.031942,
+          "rel": -0.019739
+        }
+      },
+      "stable": true,
+      "streak": 2,
+      "trigger": true
+    }
+  ],
+  "iptm_trace": [],
+  "iptm_trace_note": "无"
+}

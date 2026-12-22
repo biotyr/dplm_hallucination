@@ -1,0 +1,46 @@
+/home/taoyr/anaconda3/envs/esmbind/lib/python3.12/site-packages/transformer_engine/__init__.py:59: RuntimeWarning: Detected a Jax installation but could not find the shared object file for the Transformer Engine Jax extension library. If this is not intentional, please reinstall Transformer Engine with `pip install transformer_engine[jax]` or build from source with `NVTE_FRAMEWORK=jax`.
+  warnings.warn(
+🚨 No checkpoint found for ESMCForSequenceClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+🚨 No checkpoint found for ESMCForTokenClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+[condhall] bd.STEPS -> 150 (上限; 早停可提前)
+[condhall] data/ 预设 3RRQ_single: 链序 ['A']
+[condhall] 默认模式: 自动装载 preset 热点 ['A:S29', 'A:P99']
+[condhall] 注入源 /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/dplm_candidates.probs.pt:final_prob: lane 0, L=158, 行和 1.0000
+[condhall] 早停: 启用 {'window': 5, 'rel_delta': 0.05, 'abs_delta': None, 'patience': 2, 'min_steps': 30}
+
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 73.15it/s]
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 78.28it/s]
+2026-12-09 16:12:49,535 INFO: inter_loss_mode='hotspot_neighborhood': 17/129 target residues selected for the inter loss domain (hotspots ['A:S29', 'A:P99']).
+2026-12-09 16:13:27,235 INFO:   step   0  |  intra_contact_loss=2.8567  inter_contact_loss=2.8283  glob_loss=0.2107  epitope_loss=1.6703  total_loss=6.0792  plm_loss=2.3594  time=37.6851  peak_allocated_gib=17.9088  peak_reserved_gib=18.6270  T=n/a
+2026-12-09 16:13:35,923 INFO:   step   5  |  intra_contact_loss=1.9699  inter_contact_loss=1.8753  glob_loss=0.1526  epitope_loss=0.5144  total_loss=4.7728  plm_loss=2.5625  time=1.7375  peak_allocated_gib=17.9400  peak_reserved_gib=18.7070  T=n/a
+2026-12-09 16:13:44,629 INFO:   step  10  |  intra_contact_loss=1.8109  inter_contact_loss=1.6383  glob_loss=0.2524  epitope_loss=0.4008  total_loss=4.4755  plm_loss=2.5000  time=1.7382  peak_allocated_gib=17.9400  peak_reserved_gib=18.7070  T=n/a
+2026-12-09 16:13:53,562 INFO:   step  15  |  intra_contact_loss=1.6620  inter_contact_loss=1.5309  glob_loss=0.2753  epitope_loss=0.4672  total_loss=4.3851  plm_loss=2.5000  time=1.9393  peak_allocated_gib=17.9400  peak_reserved_gib=18.7070  T=n/a
+2026-12-09 16:14:02,314 INFO:   step  20  |  intra_contact_loss=1.7242  inter_contact_loss=1.3922  glob_loss=0.2697  epitope_loss=0.1949  total_loss=4.1783  plm_loss=2.4688  time=1.7491  peak_allocated_gib=17.9400  peak_reserved_gib=18.7070  T=n/a
+2026-12-09 16:14:11,081 INFO:   step  25  |  intra_contact_loss=1.8180  inter_contact_loss=3.2023  glob_loss=0.1773  epitope_loss=1.4062  total_loss=5.5300  plm_loss=2.2812  time=1.7514  peak_allocated_gib=17.9400  peak_reserved_gib=18.7070  T=n/a
+2026-12-09 16:14:19,854 INFO:   step  30  |  intra_contact_loss=1.5801  inter_contact_loss=1.6097  glob_loss=0.1958  epitope_loss=0.2653  total_loss=4.2355  plm_loss=2.4688  time=1.7527  peak_allocated_gib=17.9400  peak_reserved_gib=18.7070  T=n/a
+2026-12-09 16:14:27,599 INFO: fold_rescue: step 35 folding progressing, staying in phase 1 for the remaining steps.
+2026-12-09 16:14:28,782 INFO:   step  35  |  intra_contact_loss=1.5470  inter_contact_loss=1.5755  glob_loss=0.1833  epitope_loss=0.2395  total_loss=4.1083  plm_loss=2.3906  time=1.7485  peak_allocated_gib=17.9400  peak_reserved_gib=18.7070  T=n/a
+[condhall] 模型加载完成 10s
+[condhall] LossMonitor 已挂接 -> /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/phase5/3RRQ_single_condhall_L158_seed0_hs_p5/monitor_log.jsonl
+Loading CCD dictionary from /home/taoyr/.cache/huggingface/hub/models--biohub--ESMFold2/snapshots/8fc3ff471022fdce52c77030685eb775de0c00a3/ccd.pkl
+[condhall] 初始单纯形 <- /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/dplm_candidates.probs.pt:final_prob (project_simplex 到引擎掩码单纯形; 动量链从注入态出发)
+[condhall] 早停触发: step 39: loss 趋稳 (streak=2): {}
+[condhall] 实际执行 39 步 (上限 150, 早停=是)
+[condhall] 终态序列 (158 aa): SPFTRDGLGGAGLSAAERAQLLANFDAFPARREADFGLLAEVAANLEEFGRQSPGASRRQ...
+[condhall] 终评 (ESMFold2-Experimental-Cutoff2025): iPTM=0.7697 pair=0.4873 ipSAE=0.6424
+[monitor] WARNING: 记录 39 步 != 预期 150
+[monitor] ===== 汇总: 39 steps (3RRQ_single_condhall_L158_seed0_hs_p5) =====
+[monitor] loss (batch-mean)             前10均值      后10均值       min@step       max@step
+[monitor] intra_contact_loss           2.3339     1.6394     1.5258@26      2.8567@0  
+[monitor] inter_contact_loss           2.3862     1.6022     1.3922@20      3.4484@23 
+[monitor] glob_loss                    0.2286     0.1988     0.1426@11      0.2753@15 
+[monitor] epitope_loss                 1.2176     0.2800     0.1219@22      2.0281@9  
+[monitor] plm_loss                     2.4922     2.4547     2.2812@25      2.6250@8  
+[monitor] total_loss                   3.0145     1.8006     1.6768@22      4.0300@8  
+[monitor] phase 时间线: P1[0..38]
+[monitor] top1_mean: 0.717@0 0.669@9 0.668@19 0.673@29 0.670@38  |  n_decided(>=0.5): 129@0 122@9 126@19 125@29 122@38
+[condhall] 完成 131s -> /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/phase5/3RRQ_single_condhall_L158_seed0_hs_p5

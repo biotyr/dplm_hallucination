@@ -1,0 +1,65 @@
+{
+  "args": {
+    "legacy_full": false,
+    "target_name": "3RRQ_single",
+    "target_sequence": null,
+    "binder_name": "minibinder",
+    "binder_sequence": null,
+    "is_antibody": "false",
+    "seed": 0,
+    "batch_size": 1,
+    "target_hotspot_ids": null,
+    "no_hotspots": false,
+    "epitope_contact_distance": 12.0,
+    "epitope_weight": null,
+    "max_steps": 150,
+    "ex_intra": 1.5,
+    "ex_inter": 2.0,
+    "ex_epitope": 0.5,
+    "ex_glob": 0.3,
+    "ex_plm": 2.75,
+    "ex_n_decided": null,
+    "ex_top1_mean": null,
+    "ex_min_step": 0,
+    "ex_disable": false,
+    "no_stop_on_capture": false,
+    "ex_require": false,
+    "es_disable": true,
+    "es_window": 5,
+    "es_rel_delta": 0.05,
+    "es_patience": 2,
+    "es_min_steps": 30,
+    "hero_critics": null,
+    "no_patch_a": false,
+    "online": false,
+    "save_monitor": true,
+    "save_captured": true,
+    "fold_captured": false,
+    "output_dir": "/home/taoyr/projects/dplm-hallucination/fusion/outputs",
+    "tag": "inline3"
+  },
+  "mode": "inline",
+  "engine": {
+    "path": "/home/taoyr/projects/dplm-hallucination/refrepos/esmfold2-hallucination",
+    "source_repo": "/home/taoyr/projects/pipeline",
+    "source_commit": "fd2cd23",
+    "md5": {
+      "esmcp/binder_design.py": "91fdb7aebe802fbf48de3c0280c7cbe0",
+      "ipsae.py": "545a1f7ad34f60a53d4f3086f6c177d0"
+    }
+  },
+  "early_stop": null,
+  "n_steps_executed": 84,
+  "captured": {
+    "step": 83,
+    "phase": 1,
+    "metrics": {
+      "intra_contact_loss": 1.4227780103683472,
+      "inter_contact_loss": 1.5391626358032227,
+      "epitope_loss": 0.17333984375,
+      "glob_loss": -0.24124932289123535,
+      "plm_loss": 2.734375
+    }
+  },
+  "elapsed_s": 192.6120035648346
+}

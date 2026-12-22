@@ -1,0 +1,705 @@
+{
+  "config": {
+    "keys": [
+      "total_loss"
+    ],
+    "window": 10,
+    "rel_delta": null,
+    "abs_delta": null,
+    "patience": 2,
+    "min_steps": 30
+  },
+  "enabled": false,
+  "stopped_early": false,
+  "stop_reason": null,
+  "n_steps_executed": 150,
+  "decisions": [
+    {
+      "step": 1,
+      "checked": false
+    },
+    {
+      "step": 2,
+      "checked": false
+    },
+    {
+      "step": 3,
+      "checked": false
+    },
+    {
+      "step": 4,
+      "checked": false
+    },
+    {
+      "step": 5,
+      "checked": false
+    },
+    {
+      "step": 6,
+      "checked": false
+    },
+    {
+      "step": 7,
+      "checked": false
+    },
+    {
+      "step": 8,
+      "checked": false
+    },
+    {
+      "step": 9,
+      "checked": false
+    },
+    {
+      "step": 10,
+      "checked": false
+    },
+    {
+      "step": 11,
+      "checked": false
+    },
+    {
+      "step": 12,
+      "checked": false
+    },
+    {
+      "step": 13,
+      "checked": false
+    },
+    {
+      "step": 14,
+      "checked": false
+    },
+    {
+      "step": 15,
+      "checked": false
+    },
+    {
+      "step": 16,
+      "checked": false
+    },
+    {
+      "step": 17,
+      "checked": false
+    },
+    {
+      "step": 18,
+      "checked": false
+    },
+    {
+      "step": 19,
+      "checked": false
+    },
+    {
+      "step": 20,
+      "checked": false
+    },
+    {
+      "step": 21,
+      "checked": false
+    },
+    {
+      "step": 22,
+      "checked": false
+    },
+    {
+      "step": 23,
+      "checked": false
+    },
+    {
+      "step": 24,
+      "checked": false
+    },
+    {
+      "step": 25,
+      "checked": false
+    },
+    {
+      "step": 26,
+      "checked": false
+    },
+    {
+      "step": 27,
+      "checked": false
+    },
+    {
+      "step": 28,
+      "checked": false
+    },
+    {
+      "step": 29,
+      "checked": false
+    },
+    {
+      "step": 30,
+      "checked": false
+    },
+    {
+      "step": 31,
+      "checked": false
+    },
+    {
+      "step": 32,
+      "checked": false
+    },
+    {
+      "step": 33,
+      "checked": false
+    },
+    {
+      "step": 34,
+      "checked": false
+    },
+    {
+      "step": 35,
+      "checked": false
+    },
+    {
+      "step": 36,
+      "checked": false
+    },
+    {
+      "step": 37,
+      "checked": false
+    },
+    {
+      "step": 38,
+      "checked": false
+    },
+    {
+      "step": 39,
+      "checked": false
+    },
+    {
+      "step": 40,
+      "checked": false
+    },
+    {
+      "step": 41,
+      "checked": false
+    },
+    {
+      "step": 42,
+      "checked": false
+    },
+    {
+      "step": 43,
+      "checked": false
+    },
+    {
+      "step": 44,
+      "checked": false
+    },
+    {
+      "step": 45,
+      "checked": false
+    },
+    {
+      "step": 46,
+      "checked": false
+    },
+    {
+      "step": 47,
+      "checked": false
+    },
+    {
+      "step": 48,
+      "checked": false
+    },
+    {
+      "step": 49,
+      "checked": false
+    },
+    {
+      "step": 50,
+      "checked": false
+    },
+    {
+      "step": 51,
+      "checked": false
+    },
+    {
+      "step": 52,
+      "checked": false
+    },
+    {
+      "step": 53,
+      "checked": false
+    },
+    {
+      "step": 54,
+      "checked": false
+    },
+    {
+      "step": 55,
+      "checked": false
+    },
+    {
+      "step": 56,
+      "checked": false
+    },
+    {
+      "step": 57,
+      "checked": false
+    },
+    {
+      "step": 58,
+      "checked": false
+    },
+    {
+      "step": 59,
+      "checked": false
+    },
+    {
+      "step": 60,
+      "checked": false
+    },
+    {
+      "step": 61,
+      "checked": false
+    },
+    {
+      "step": 62,
+      "checked": false
+    },
+    {
+      "step": 63,
+      "checked": false
+    },
+    {
+      "step": 64,
+      "checked": false
+    },
+    {
+      "step": 65,
+      "checked": false
+    },
+    {
+      "step": 66,
+      "checked": false
+    },
+    {
+      "step": 67,
+      "checked": false
+    },
+    {
+      "step": 68,
+      "checked": false
+    },
+    {
+      "step": 69,
+      "checked": false
+    },
+    {
+      "step": 70,
+      "checked": false
+    },
+    {
+      "step": 71,
+      "checked": false
+    },
+    {
+      "step": 72,
+      "checked": false
+    },
+    {
+      "step": 73,
+      "checked": false
+    },
+    {
+      "step": 74,
+      "checked": false
+    },
+    {
+      "step": 75,
+      "checked": false
+    },
+    {
+      "step": 76,
+      "checked": false
+    },
+    {
+      "step": 77,
+      "checked": false
+    },
+    {
+      "step": 78,
+      "checked": false
+    },
+    {
+      "step": 79,
+      "checked": false
+    },
+    {
+      "step": 80,
+      "checked": false
+    },
+    {
+      "step": 81,
+      "checked": false
+    },
+    {
+      "step": 82,
+      "checked": false
+    },
+    {
+      "step": 83,
+      "checked": false
+    },
+    {
+      "step": 84,
+      "checked": false
+    },
+    {
+      "step": 85,
+      "checked": false
+    },
+    {
+      "step": 86,
+      "checked": false
+    },
+    {
+      "step": 87,
+      "checked": false
+    },
+    {
+      "step": 88,
+      "checked": false
+    },
+    {
+      "step": 89,
+      "checked": false
+    },
+    {
+      "step": 90,
+      "checked": false
+    },
+    {
+      "step": 91,
+      "checked": false
+    },
+    {
+      "step": 92,
+      "checked": false
+    },
+    {
+      "step": 93,
+      "checked": false
+    },
+    {
+      "step": 94,
+      "checked": false
+    },
+    {
+      "step": 95,
+      "checked": false
+    },
+    {
+      "step": 96,
+      "checked": false
+    },
+    {
+      "step": 97,
+      "checked": false
+    },
+    {
+      "step": 98,
+      "checked": false
+    },
+    {
+      "step": 99,
+      "checked": false
+    },
+    {
+      "step": 100,
+      "checked": false
+    },
+    {
+      "step": 101,
+      "checked": false
+    },
+    {
+      "step": 102,
+      "checked": false
+    },
+    {
+      "step": 103,
+      "checked": false
+    },
+    {
+      "step": 104,
+      "checked": false
+    },
+    {
+      "step": 105,
+      "checked": false
+    },
+    {
+      "step": 106,
+      "checked": false
+    },
+    {
+      "step": 107,
+      "checked": false
+    },
+    {
+      "step": 108,
+      "checked": false
+    },
+    {
+      "step": 109,
+      "checked": false
+    },
+    {
+      "step": 110,
+      "checked": false
+    },
+    {
+      "step": 111,
+      "checked": false
+    },
+    {
+      "step": 112,
+      "checked": false
+    },
+    {
+      "step": 113,
+      "checked": false
+    },
+    {
+      "step": 114,
+      "checked": false
+    },
+    {
+      "step": 115,
+      "checked": false
+    },
+    {
+      "step": 116,
+      "checked": false
+    },
+    {
+      "step": 117,
+      "checked": false
+    },
+    {
+      "step": 118,
+      "checked": false
+    },
+    {
+      "step": 119,
+      "checked": false
+    },
+    {
+      "step": 120,
+      "checked": false
+    },
+    {
+      "step": 121,
+      "checked": false
+    },
+    {
+      "step": 122,
+      "checked": false
+    },
+    {
+      "step": 123,
+      "checked": false
+    },
+    {
+      "step": 124,
+      "checked": false
+    },
+    {
+      "step": 125,
+      "checked": false
+    },
+    {
+      "step": 126,
+      "checked": false
+    },
+    {
+      "step": 127,
+      "checked": false
+    },
+    {
+      "step": 128,
+      "checked": false
+    },
+    {
+      "step": 129,
+      "checked": false
+    },
+    {
+      "step": 130,
+      "checked": false
+    },
+    {
+      "step": 131,
+      "checked": false
+    },
+    {
+      "step": 132,
+      "checked": false
+    },
+    {
+      "step": 133,
+      "checked": false
+    },
+    {
+      "step": 134,
+      "checked": false
+    },
+    {
+      "step": 135,
+      "checked": false
+    },
+    {
+      "step": 136,
+      "checked": false
+    },
+    {
+      "step": 137,
+      "checked": false
+    },
+    {
+      "step": 138,
+      "checked": false
+    },
+    {
+      "step": 139,
+      "checked": false
+    },
+    {
+      "step": 140,
+      "checked": false
+    },
+    {
+      "step": 141,
+      "checked": false
+    },
+    {
+      "step": 142,
+      "checked": false
+    },
+    {
+      "step": 143,
+      "checked": false
+    },
+    {
+      "step": 144,
+      "checked": false
+    },
+    {
+      "step": 145,
+      "checked": false
+    },
+    {
+      "step": 146,
+      "checked": false
+    },
+    {
+      "step": 147,
+      "checked": false
+    },
+    {
+      "step": 148,
+      "checked": false
+    },
+    {
+      "step": 149,
+      "checked": false
+    },
+    {
+      "step": 150,
+      "checked": false
+    }
+  ],
+  "iptm_trace": [
+    {
+      "iptm": 0.8447772264480591,
+      "ptm": 0.8897914886474609
+    },
+    {
+      "iptm": 0.8216443061828613,
+      "ptm": 0.8749760985374451
+    },
+    {
+      "iptm": 0.8210469484329224,
+      "ptm": 0.8775365352630615
+    },
+    {
+      "iptm": 0.8244373798370361,
+      "ptm": 0.8758465051651001
+    },
+    {
+      "iptm": 0.8414713144302368,
+      "ptm": 0.8853165507316589
+    },
+    {
+      "iptm": 0.8429251909255981,
+      "ptm": 0.8939861059188843
+    },
+    {
+      "iptm": 0.7893707752227783,
+      "ptm": 0.8630863428115845
+    },
+    {
+      "iptm": 0.8091194033622742,
+      "ptm": 0.8591097593307495
+    },
+    {
+      "iptm": 0.8151515126228333,
+      "ptm": 0.862676739692688
+    },
+    {
+      "iptm": 0.8049068450927734,
+      "ptm": 0.8611219525337219
+    },
+    {
+      "iptm": 0.8274593949317932,
+      "ptm": 0.8655174374580383
+    },
+    {
+      "iptm": 0.7926565408706665,
+      "ptm": 0.8453301787376404
+    },
+    {
+      "iptm": 0.8330457806587219,
+      "ptm": 0.8774538636207581
+    },
+    {
+      "iptm": 0.8443053960800171,
+      "ptm": 0.8780295252799988
+    },
+    {
+      "iptm": 0.842038094997406,
+      "ptm": 0.884850025177002
+    },
+    {
+      "iptm": 0.7383372187614441,
+      "ptm": 0.8350847363471985
+    },
+    {
+      "iptm": 0.8054516911506653,
+      "ptm": 0.8648291230201721
+    },
+    {
+      "iptm": 0.7854405045509338,
+      "ptm": 0.8414027094841003
+    },
+    {
+      "iptm": 0.8244093656539917,
+      "ptm": 0.8823220133781433
+    },
+    {
+      "iptm": 0.8068781495094299,
+      "ptm": 0.8639798164367676
+    },
+    {
+      "iptm": 0.8473421931266785,
+      "ptm": 0.8805527091026306
+    }
+  ],
+  "iptm_trace_note": "尾窗逐步 iPTM (calculate_confidence 折叠); 对应 step 129..149"
+}

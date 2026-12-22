@@ -1,0 +1,48 @@
+{
+  "args": {
+    "target_name": "3RRQ_single",
+    "binder_name": "minibinder",
+    "target_sequence": null,
+    "binder_sequence": null,
+    "is_antibody": "auto",
+    "seed": 0,
+    "batch_size": 1,
+    "target_hotspot_ids": null,
+    "epitope_contact_distance": 12.0,
+    "optimizer": "pgd",
+    "inter_loss_mode": "auto",
+    "fold_rescue_schedule": "auto",
+    "steps": 5,
+    "epitope_weight": null,
+    "use_scaling_critics": false,
+    "hero_critics": null,
+    "no_patch_a": false,
+    "online": false,
+    "output_dir": "./outputs",
+    "tag": "smoke"
+  },
+  "auto_resolved_inside_design_binder": "inter_loss_mode/fold_rescue_schedule 传 None 时引擎内按热点任务解析",
+  "recipe_source": "本地运行配方: pipeline/test/e2e/run_e2e.py (HF offline + hero 限 1 + Patch A) 与 pipeline/test/module_tests/diag_pgd_optimizer.py (design 调用)",
+  "elapsed_s": 50.78375744819641,
+  "provenance": {
+    "source_repo": "/home/taoyr/projects/pipeline",
+    "source_commit": "fd2cd23",
+    "copied_files": {
+      "esmcp/binder_design.py": {
+        "md5": "91fdb7aebe802fbf48de3c0280c7cbe0"
+      },
+      "ipsae.py": {
+        "md5": "545a1f7ad34f60a53d4f3086f6c177d0"
+      },
+      "data/rcsb_pdb_3RRQ.fasta": {
+        "md5": "43c727119a7881ada0463e154a20456c"
+      },
+      "data/rcsb_pdb_4ZQK.fasta": {
+        "md5": "289fd39db2d9bb1c4bb148deb26f1105"
+      },
+      "data/hotspot.txt": {
+        "md5": "53cffe0786727b464a00023ddc147fe3"
+      }
+    }
+  }
+}

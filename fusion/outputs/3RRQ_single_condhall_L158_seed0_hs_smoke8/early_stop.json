@@ -1,0 +1,50 @@
+{
+  "config": {
+    "keys": [
+      "total_loss"
+    ],
+    "window": 10,
+    "rel_delta": null,
+    "abs_delta": null,
+    "patience": 2,
+    "min_steps": 30
+  },
+  "enabled": false,
+  "stopped_early": false,
+  "stop_reason": null,
+  "n_steps_executed": 8,
+  "decisions": [
+    {
+      "step": 1,
+      "checked": false
+    },
+    {
+      "step": 2,
+      "checked": false
+    },
+    {
+      "step": 3,
+      "checked": false
+    },
+    {
+      "step": 4,
+      "checked": false
+    },
+    {
+      "step": 5,
+      "checked": false
+    },
+    {
+      "step": 6,
+      "checked": false
+    },
+    {
+      "step": 7,
+      "checked": false
+    },
+    {
+      "step": 8,
+      "checked": false
+    }
+  ]
+}

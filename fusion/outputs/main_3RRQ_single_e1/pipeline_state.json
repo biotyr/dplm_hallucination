@@ -1,0 +1,49 @@
+{
+  "run_dir": "/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1",
+  "target": "3RRQ_single",
+  "seed": 0,
+  "tag": "e1",
+  "stages": {
+    "halluc": {
+      "index": 1,
+      "status": "skipped",
+      "artifacts": {
+        "captured_state": "/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/phase1/3RRQ_single_inline_seed0_hs_p1/captured_state.pt"
+      },
+      "elapsed_s": null
+    },
+    "fold": {
+      "index": 2,
+      "status": "skipped",
+      "artifacts": {
+        "pdb": "/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/structures/3RRQ_single__step0042.pdb"
+      },
+      "elapsed_s": null
+    },
+    "tokens": {
+      "index": 3,
+      "status": "skipped",
+      "artifacts": {
+        "tokens": "/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/structures/binder.tokens.json"
+      },
+      "elapsed_s": null
+    },
+    "dplm": {
+      "index": 4,
+      "status": "done",
+      "artifacts": {
+        "probs": "/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/dplm_candidates.probs.pt",
+        "candidates": "/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/dplm_candidates.json"
+      },
+      "elapsed_s": 14.225348234176636
+    },
+    "condhall": {
+      "index": 5,
+      "status": "done",
+      "artifacts": {
+        "run_config": "/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/phase5/3RRQ_single_condhall_L158_seed0_hs_p5/run_config.json"
+      },
+      "elapsed_s": 141.26399278640747
+    }
+  }
+}

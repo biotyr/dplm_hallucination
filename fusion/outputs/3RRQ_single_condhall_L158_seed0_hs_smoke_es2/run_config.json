@@ -1,0 +1,94 @@
+{
+  "args": {
+    "init_probs_pt": "outputs/3RRQ_cond_step61.probs.pt",
+    "init_lane": 0,
+    "probs_key": "final_prob",
+    "probs_step": null,
+    "target_name": "3RRQ_single",
+    "target_sequence": null,
+    "target_hotspot_ids": null,
+    "no_hotspots": false,
+    "binder_sequence": null,
+    "is_antibody": "false",
+    "seed": 0,
+    "max_steps": 60,
+    "epitope_contact_distance": 12.0,
+    "epitope_weight": null,
+    "es_keys": [
+      "total_loss"
+    ],
+    "es_window": 2,
+    "es_rel_delta": 100.0,
+    "es_abs_delta": null,
+    "es_patience": 1,
+    "es_min_steps": 5,
+    "hero_critics": null,
+    "no_patch_a": false,
+    "online": false,
+    "no_monitor": false,
+    "output_dir": "/home/taoyr/projects/dplm-hallucination/fusion/outputs",
+    "tag": "smoke_es2"
+  },
+  "mode": {
+    "optimizer": "pgd",
+    "inter_loss_mode": "auto->hotspot_neighborhood",
+    "fold_rescue": "auto->True",
+    "init_source": "outputs/3RRQ_cond_step61.probs.pt:final_prob",
+    "init_lane": 0,
+    "binder_len": 158,
+    "stopped_early": true,
+    "n_steps": 5,
+    "early_stop_cfg": {
+      "keys": [
+        "total_loss"
+      ],
+      "window": 2,
+      "rel_delta": 100.0,
+      "abs_delta": null,
+      "patience": 1,
+      "min_steps": 5
+    }
+  },
+  "recipe_source": "refrepos/esmfold2-hallucination 配方 (同 run_halluc); 钩子: 初始单纯形注入 + LossMonitor + 早停信号",
+  "engine": {
+    "path": "/home/taoyr/projects/dplm-hallucination/refrepos/esmfold2-hallucination",
+    "source_repo": "/home/taoyr/projects/pipeline",
+    "source_commit": "fd2cd23",
+    "md5": {
+      "esmcp/binder_design.py": "91fdb7aebe802fbf48de3c0280c7cbe0",
+      "ipsae.py": "545a1f7ad34f60a53d4f3086f6c177d0"
+    }
+  },
+  "elapsed_s": 68.19715142250061,
+  "final_fold": {
+    "iptm": 0.15895667672157288,
+    "ptm": 0.5749912858009338,
+    "pair_chains_iptm": 0.08990862220525742,
+    "pair_chains_iptm_detail": {
+      "merged_t2b": 0.08990862220525742,
+      "merged_b2t": 0.1417866200208664,
+      "chains": {
+        "A": {
+          "t2b": 0.08990862220525742,
+          "b2t": 0.1417866200208664
+        }
+      }
+    },
+    "ipsae": 0.0,
+    "ipsae_detail": {
+      "ipsae_t2b": 0.0,
+      "ipsae_b2t": 0.004904181498877562,
+      "anchor_t2b": 0,
+      "n0res_at_anchor": 0,
+      "chains": {
+        "A": {
+          "t2b": 0.0,
+          "b2t": 0.004904181498877562
+        }
+      }
+    },
+    "distogram_iptm_proxy": 0.380058978273897,
+    "cdr_distogram_iptm_proxy": NaN
+  },
+  "final_sequence": "MEELLSNVGAYIAEVNAEIAEMKNALAAIPKGSDEYMWFQSKVLNAEGNLAKIEEPFAGLKATIAKREALAAAGGLSPEEQKALDAAIVQNLSKILEHAFQIENIFPVLKEYHEKNPDSAAGKKMAELDAAIAKHVTTLMGIHAKMGADLAAYKAANA"
+}

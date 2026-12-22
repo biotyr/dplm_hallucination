@@ -1,0 +1,62 @@
+{
+  "args": {
+    "legacy_full": true,
+    "target_name": "3RRQ_single",
+    "target_sequence": null,
+    "binder_name": "minibinder",
+    "binder_sequence": null,
+    "is_antibody": "false",
+    "seed": 0,
+    "batch_size": 1,
+    "target_hotspot_ids": null,
+    "no_hotspots": false,
+    "epitope_contact_distance": 12.0,
+    "epitope_weight": null,
+    "max_steps": 5,
+    "ex_intra": 1.5,
+    "ex_inter": 2.0,
+    "ex_epitope": 0.5,
+    "ex_glob": 0.3,
+    "ex_plm": 2.75,
+    "ex_n_decided": null,
+    "ex_top1_mean": null,
+    "ex_min_step": 0,
+    "ex_disable": false,
+    "no_stop_on_capture": false,
+    "ex_require": false,
+    "es_disable": false,
+    "es_window": 5,
+    "es_rel_delta": 0.05,
+    "es_patience": 2,
+    "es_min_steps": 30,
+    "hero_critics": null,
+    "no_patch_a": false,
+    "online": false,
+    "save_monitor": false,
+    "save_captured": true,
+    "fold_captured": false,
+    "output_dir": "/home/taoyr/projects/dplm-hallucination/fusion/outputs",
+    "tag": "legacy_smoke"
+  },
+  "mode": "legacy_full",
+  "default_mode": {
+    "optimizer": "pgd",
+    "inter_loss_mode": "auto -> hotspot_neighborhood (热点任务)",
+    "fold_rescue_schedule": "auto -> True (热点任务)",
+    "hotspots": [
+      "A:S29",
+      "A:P99"
+    ]
+  },
+  "recipe_source": "refrepos/esmfold2-hallucination/run_stage1.py 本地配方 (HF offline + hero 限 1 + Patch A); 引擎文件零改动",
+  "engine": {
+    "path": "/home/taoyr/projects/dplm-hallucination/refrepos/esmfold2-hallucination",
+    "source_repo": "/home/taoyr/projects/pipeline",
+    "source_commit": "fd2cd23",
+    "md5": {
+      "esmcp/binder_design.py": "91fdb7aebe802fbf48de3c0280c7cbe0",
+      "ipsae.py": "545a1f7ad34f60a53d4f3086f6c177d0"
+    }
+  },
+  "elapsed_s": 63.149352073669434
+}

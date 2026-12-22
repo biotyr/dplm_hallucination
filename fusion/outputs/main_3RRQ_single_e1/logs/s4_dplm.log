@@ -1,0 +1,44 @@
+/home/taoyr/anaconda3/envs/dplm/lib/python3.9/site-packages/lightning_fabric/__init__.py:40: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2026-12-09 16:12:15,410] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m Please specify the CUTLASS repo directory as environment variable $CUTLASS_PATH
+[93m [WARNING] [0m sparse_attn requires a torch version >= 1.5 and < 2.0 but detected 2.2
+[93m [WARNING] [0m using untested triton version (2.2.0), only 1.0.0 is known to be compatible
+[cond] 加载 airkingbd/dplm2_bit_650m ...
+/home/taoyr/anaconda3/envs/dplm/lib/python3.9/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+/home/taoyr/anaconda3/envs/dplm/lib/python3.9/site-packages/esm/pretrained.py:215: UserWarning: Regression weights not found, predicting contacts will not produce correct results.
+  warnings.warn(
+Loading struct_tokenizer...
+Restored from "airkingbd/struct_tokenizer" with 0 missing and 0 unexpected keys
+[cond] 结构 token: /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/structures/3RRQ_single__step0042.pdb 链 B (158 残基)
+[cond] 源=/home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/phase1/3RRQ_single_inline_seed0_hs_p1/captured_state.pt L=158 struct_mode=fixed consensus>=0.5 num_seqs=4 max_iter=50 seed=0
+
+Decoding:   0%|          | 0/50 [00:00<?, ?it/s]
+Decoding:   2%|▏         | 1/50 [00:00<00:10,  4.89it/s]
+Decoding:   8%|▊         | 4/50 [00:00<00:03, 13.08it/s]
+Decoding:  14%|█▍        | 7/50 [00:00<00:02, 16.88it/s]
+Decoding:  20%|██        | 10/50 [00:00<00:02, 19.00it/s]
+Decoding:  26%|██▌       | 13/50 [00:00<00:01, 20.24it/s]
+Decoding:  32%|███▏      | 16/50 [00:00<00:01, 21.07it/s]
+Decoding:  38%|███▊      | 19/50 [00:01<00:01, 21.58it/s]
+Decoding:  44%|████▍     | 22/50 [00:01<00:01, 21.97it/s]
+Decoding:  50%|█████     | 25/50 [00:01<00:01, 22.24it/s]
+Decoding:  56%|█████▌    | 28/50 [00:01<00:00, 22.42it/s]
+Decoding:  62%|██████▏   | 31/50 [00:01<00:00, 22.55it/s]
+Decoding:  68%|██████▊   | 34/50 [00:01<00:00, 22.63it/s]
+Decoding:  74%|███████▍  | 37/50 [00:01<00:00, 22.68it/s]
+Decoding:  80%|████████  | 40/50 [00:01<00:00, 22.73it/s]
+Decoding:  86%|████████▌ | 43/50 [00:02<00:00, 22.76it/s]
+Decoding:  92%|█████████▏| 46/50 [00:02<00:00, 22.79it/s]
+Decoding:  98%|█████████▊| 49/50 [00:02<00:00, 22.80it/s]
+Decoding: 100%|██████████| 50/50 [00:02<00:00, 21.15it/s]
+[cond] 注入: 共识固定 30 位, 首步替换分布 128 位 (仅一次), 解码 50 步
+  seq0: SPFTRDGAGGAGISAAERAQLLADFDAFWARMEADFGFLEAVAANLEEFGRQHPPASRRQWEAVFSALERVLAEREAAQKPYLAGLAGEEAELADFHRSAVAWLKFLFGPPGRRLAGGTGGDGAARAAALPAYRRFLAEQRAARERRLAAPLEAIRAA
+  seq1: SPFTRDGPGGAGISEEERARLLADFDAFWARMEADFGFLAAVAENLQRFGREHPDASRREWEAVFSALERVLREREAAQKPYLQGLAGMEEELRAFERRAVEWLKFLFGPPGRLLSGGTGGDGEARERALPEFRRRLAELRAERERRLAAPLAAIEAA
+  seq2: SPFTRDGAGGAGVSAEERARLLADFDAFWARMEADFGFLAAVAENLQQFGRQHPPASRREWEAVFSALEQVLRAREAAQKPYLQGLAGMEAELRDFEASAVAWLKFLFGPPGRRLAGGTGGDGAARAAALPEFRRRLAELRQQREARLAAPLAAIRAA
+  seq3: SAFTRDGAGGAGISAEERARLLADFDAFWARMEADFGFLAAVAENLQRFGQEHPPASRREWEAVFSALERVLAAREAEQKPYLRGLAGMEAELADFHRSAVAWLKFLFGPPGRRLAGGTGGDGEARARALPLFRQRLAELRAERERRLARPLEAIRAA
+[cond] 概率矩阵 -> /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/dplm_candidates.probs.pt (step_probs (50, 4, 158, 20))
+[cond] JSON -> /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/dplm_candidates.json

@@ -1,0 +1,356 @@
+{
+  "$schema_note": "dplm-hallucination binder 设计基准任务定义（机器可读）。人为口径见 README.md 与 binder_design_tasks.md（任务说明书副本）。",
+  "package": {
+    "created": "2026-12-22",
+    "source_doc": "/home/taoyr/projects/benchmark/binder_design_tasks.md (生成日期 2026-10-30, 含 2026-11-07 修正)",
+    "source_data": "/home/taoyr/projects/benchmark/data/",
+    "hotspot_id_format": "<任务链>:<残基字母><FASTA 1-indexed 序号> —— 即引擎 binder_design.get_epitope_mask 的 chain-qualified 格式; 任务链字母 = target_sequence 中靶点链顺序 (第 1 条靶链 = A, 第 2 条 = B, binder 在最后)",
+    "hotspot_order": "各任务热点数组保持任务说明书原顺序",
+    "attempts_per_task": 100,
+    "attempts_semantics": "尝试次数 (2026-11-07 修正口径), 非成功产出条数",
+    "verification": "2026-12-22 全部热点残基字母已对照本包 FASTA 对应位置逐核通过; 31 个数据文件 md5 与 benchmark 源一致"
+  },
+  "evaluation_reference": {
+    "note": "内部基准口径, 供横向对比参照, 非设计约束",
+    "quality_gate": {"pair": 0.30, "ipSAE": 0.5, "pLDDT": 0.70, "proxy": 0.50, "clash": 0},
+    "hotspot_geometry_gate": "每个热点与 binder 最小 Cβ 距离 ≤ 10 Å, 且 12 Å 内 ≥ 3 个 binder 残基",
+    "sequence_health": "序列熵 ~3 nats, 避免长同聚与高 top2 占比"
+  },
+  "tasks": [
+    {
+      "index": 1,
+      "name": "TREM2",
+      "pdb_id": "5ELI",
+      "files": {
+        "target_fasta": "5ELI.fasta",
+        "target_pdb": "5ELI.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/5ELI.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/5ELI.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "5ELI_1", "fasta_length": 126, "structure_observed": "auth 20-131 (112 残基)"}
+      ],
+      "removed_chains": ["PDB 链 B (同源二聚体另一 protomer, 背景)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 53, "residue": "L", "pdb_auth": 69, "hotspot_id": "A:L53"},
+        {"task_chain": "A", "fasta_index": 58, "residue": "F", "pdb_auth": 74, "hotspot_id": "A:F58"},
+        {"task_chain": "A", "fasta_index": 55, "residue": "L", "pdb_auth": 71, "hotspot_id": "A:L55"}
+      ],
+      "binder_length": 70,
+      "notes": "同源二聚体, 单链口径 (内部实测成功 binder 跨链率 0%)"
+    },
+    {
+      "index": 2,
+      "name": "VEGF-A",
+      "pdb_id": "1VPF",
+      "files": {
+        "target_fasta": "1VPF.fasta",
+        "target_pdb": "1VPF.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/1VPF.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/1VPF.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "1VPF_1", "fasta_length": 102, "structure_observed": "auth 14-107 (94 残基)"},
+        {"task_chain": "B", "pdb_chain": "B", "fasta_record": "1VPF_1", "fasta_length": 102, "structure_observed": "auth 14-107 (94 残基)"}
+      ],
+      "removed_chains": ["PDB 链 C/D (若存在, 背景); 任务对象仅为链 A+B"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 11, "residue": "M", "pdb_auth": 18, "hotspot_id": "A:M11"},
+        {"task_chain": "A", "fasta_index": 14, "residue": "Y", "pdb_auth": 21, "hotspot_id": "A:Y14"},
+        {"task_chain": "A", "fasta_index": 10, "residue": "F", "pdb_auth": 17, "hotspot_id": "A:F10"},
+        {"task_chain": "B", "fasta_index": 11, "residue": "M", "pdb_auth": 18, "hotspot_id": "B:M11"},
+        {"task_chain": "B", "fasta_index": 14, "residue": "Y", "pdb_auth": 21, "hotspot_id": "B:Y14"},
+        {"task_chain": "B", "fasta_index": 10, "residue": "F", "pdb_auth": 17, "hotspot_id": "B:F10"}
+      ],
+      "binder_length": 85,
+      "notes": "二聚体双链全保留, 热点 A/B 镜像; 内部实测 91% 成功 binder 跨链桥接两 protomer; 内部评估要求同时接触 A、B 两条 protomer 的热点才算过热点门 (多链拓扑难点靶)"
+    },
+    {
+      "index": 3,
+      "name": "IL-7Ra",
+      "pdb_id": "3DI3",
+      "files": {
+        "target_fasta": "3DI3.fasta",
+        "target_pdb": "3DI3.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/3DI3.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/3DI3.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "B", "fasta_record": "3DI3_2", "fasta_length": 223, "structure_observed": "auth 17-209 (193 残基)"}
+      ],
+      "removed_chains": ["PDB 链 A (IL-7, 天然配体)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 86, "residue": "I", "pdb_auth": 82, "hotspot_id": "A:I86"},
+        {"task_chain": "A", "fasta_index": 196, "residue": "Y", "pdb_auth": 192, "hotspot_id": "A:Y196"},
+        {"task_chain": "A", "fasta_index": 84, "residue": "L", "pdb_auth": 80, "hotspot_id": "A:L84"}
+      ],
+      "binder_length": 85,
+      "notes": "单链 B (IL-7Rα); 链 A=IL-7 剔除"
+    },
+    {
+      "index": 4,
+      "name": "PD-L1",
+      "pdb_id": "4ZQK",
+      "files": {
+        "target_fasta": "4ZQK.fasta",
+        "target_pdb": "4ZQK.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/4ZQK.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/4ZQK (1).pdb",
+        "rename_note": "源 PDB 文件名为 '4ZQK (1).pdb', 复制入本包时改名 4ZQK.pdb (内容逐字节一致, md5 已核)"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "4ZQK_1", "fasta_length": 115, "structure_observed": "auth 18-132 (115 残基)"}
+      ],
+      "removed_chains": ["PDB 链 B (PD-1, 天然受体)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 104, "residue": "A", "pdb_auth": 121, "hotspot_id": "A:A104"},
+        {"task_chain": "A", "fasta_index": 106, "residue": "Y", "pdb_auth": 123, "hotspot_id": "A:Y106"},
+        {"task_chain": "A", "fasta_index": 100, "residue": "S", "pdb_auth": 117, "hotspot_id": "A:S100"}
+      ],
+      "binder_length": 80,
+      "notes": "单链 A (PD-L1); 链 B=PD-1 剔除; md: D122/R125 被成功 binder 回避 (不在核心)"
+    },
+    {
+      "index": 5,
+      "name": "RBX1",
+      "pdb_id": "1LDJ",
+      "files": {
+        "target_fasta": "1LDJ.fasta",
+        "target_pdb": "1LDJ.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/1LDJ.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/1LDJ.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "B", "fasta_record": "1LDJ_2", "fasta_length": 90, "structure_observed": "auth 19-106 (88 残基)"}
+      ],
+      "removed_chains": ["PDB 链 A (CUL1, 760 aa)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 26, "residue": "I", "pdb_auth": 44, "hotspot_id": "A:I26"},
+        {"task_chain": "A", "fasta_index": 69, "residue": "W", "pdb_auth": 87, "hotspot_id": "A:W69"},
+        {"task_chain": "A", "fasta_index": 36, "residue": "I", "pdb_auth": 54, "hotspot_id": "A:I36"}
+      ],
+      "binder_length": 80,
+      "notes": "单链 B (RBX1); 小靶 (90 aa) + RING 微界面, 内部基准双臂均未过门, 高难靶"
+    },
+    {
+      "index": 6,
+      "name": "BHRF1",
+      "pdb_id": "2WH6",
+      "files": {
+        "target_fasta": "2WH6.fasta",
+        "target_pdb": "2WH6.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/2WH6.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/2WH6.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "2WH6_1", "fasta_length": 173, "structure_observed": "auth 2-158 (157 残基)"}
+      ],
+      "removed_chains": ["PDB 链 B (Bim BH3 肽段, 天然伙伴)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 84, "residue": "R", "pdb_auth": 71, "hotspot_id": "A:R84"},
+        {"task_chain": "A", "fasta_index": 81, "residue": "T", "pdb_auth": 68, "hotspot_id": "A:T81"},
+        {"task_chain": "A", "fasta_index": 99, "residue": "V", "pdb_auth": 86, "hotspot_id": "A:V99"}
+      ],
+      "binder_length": 75,
+      "notes": "单链 A (BHRF1); 设计对象为 Bim 结合沟槽; 内部基准双臂 3/3 全过, 易靶"
+    },
+    {
+      "index": 7,
+      "name": "TrkA",
+      "pdb_id": "1WWW",
+      "files": {
+        "target_fasta": "1WWW.fasta",
+        "target_pdb": "1WWW.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/1WWW.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/1WWW.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "X", "fasta_record": "1WWW_2", "fasta_length": 101, "structure_observed": "auth 282-382 (101 残基)"}
+      ],
+      "removed_chains": ["PDB 链 V/W (NGF, 天然配体)", "PDB 链 Y (TrkA 同源 protomer)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 15, "residue": "M", "pdb_auth": 296, "hotspot_id": "A:M15"},
+        {"task_chain": "A", "fasta_index": 10, "residue": "H", "pdb_auth": 291, "hotspot_id": "A:H10"},
+        {"task_chain": "A", "fasta_index": 13, "residue": "V", "pdb_auth": 294, "hotspot_id": "A:V13"}
+      ],
+      "binder_length": 85,
+      "notes": "单链 X (TrkA-D5); V/W=NGF, Y=同源 protomer 剔除"
+    },
+    {
+      "index": 8,
+      "name": "GDF-8",
+      "pdb_id": "5NTU",
+      "files": {
+        "target_fasta": "5NTU.fasta",
+        "target_pdb": "5NTU.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/5NTU.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/5NTU.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "5NTU_1", "fasta_length": 335, "structure_observed": "auth 46-375 (308 残基)"}
+      ],
+      "removed_chains": ["PDB 链 B (若存在, 同源 protomer 背景); 任务对象仅为链 A 单链构建"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 148, "residue": "G", "pdb_auth": 188, "hotspot_id": "A:G148"},
+        {"task_chain": "A", "fasta_index": 149, "residue": "I", "pdb_auth": 189, "hotspot_id": "A:I149"},
+        {"task_chain": "A", "fasta_index": 151, "residue": "S", "pdb_auth": 191, "hotspot_id": "A:S151"}
+      ],
+      "binder_length": 80,
+      "notes": "单链 A (pro-domain 46-266 + 生长因子域 267-375 单链构建); 内部实测 36% 成功 binder 跨链, 单链口径为压缩设定"
+    },
+    {
+      "index": 9,
+      "name": "BBF-14",
+      "pdb_id": "9HAG",
+      "files": {
+        "target_fasta": "9HAG.fasta",
+        "target_pdb": "9HAG.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/9HAG.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/9HAG.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "9HAG_1", "fasta_length": 122, "structure_observed": "auth 1-112 (112 残基)"}
+      ],
+      "removed_chains": [],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 6, "residue": "W", "pdb_auth": 6, "hotspot_id": "A:W6"},
+        {"task_chain": "A", "fasta_index": 9, "residue": "L", "pdb_auth": 9, "hotspot_id": "A:L9"},
+        {"task_chain": "A", "fasta_index": 10, "residue": "G", "pdb_auth": 10, "hotspot_id": "A:G10"}
+      ],
+      "binder_length": 70,
+      "notes": "单链; 个案级靶点 (内部证据 n=3, 2/3 接触清单按 md 顺序)"
+    },
+    {
+      "index": 10,
+      "name": "15-PGDH",
+      "pdb_id": "2GDZ",
+      "files": {
+        "target_fasta": "2GDZ.fasta",
+        "target_pdb": "2GDZ.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/2GDZ.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/2GDZ.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "2GDZ_1", "fasta_length": 267, "structure_observed": "auth 0-265 (266 残基)"}
+      ],
+      "removed_chains": [],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 217, "residue": "K", "pdb_auth": 215, "hotspot_id": "A:K217"},
+        {"task_chain": "A", "fasta_index": 221, "residue": "I", "pdb_auth": 219, "hotspot_id": "A:I221"},
+        {"task_chain": "A", "fasta_index": 249, "residue": "T", "pdb_auth": 247, "hotspot_id": "A:T249"}
+      ],
+      "binder_length": 70,
+      "notes": "单链; n=1 单例 (唯一成功 binder 主要接触 K215/I219/T247/E195, 对应本任务热点区; 原子接触计数 K215(70)/I219(51)/T247(49)/E195(44))"
+    },
+    {
+      "index": 11,
+      "name": "SC2RBD",
+      "pdb_id": "6M0J",
+      "files": {
+        "target_fasta": "6M0J.fasta",
+        "target_pdb": "6M0J.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/add/6M0J.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/add/6M0J.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "E", "fasta_record": "6M0J_2", "fasta_length": 229, "structure_observed": "auth 333-526 (194 残基)"}
+      ],
+      "removed_chains": ["PDB 链 A (ACE2, 天然受体, 仅背景)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 187, "residue": "Y", "pdb_auth": 505, "hotspot_id": "A:Y187"},
+        {"task_chain": "A", "fasta_index": 182, "residue": "T", "pdb_auth": 500, "hotspot_id": "A:T182"},
+        {"task_chain": "A", "fasta_index": 183, "residue": "N", "pdb_auth": 501, "hotspot_id": "A:N183"}
+      ],
+      "binder_length": null,
+      "notes": "单链 E (SARS-CoV-2 RBD, Wuhan 株, RBM crop 333-526); 热点=ACE2 结合面 (三重证据: ACE2 界面 + UniProt RBM 注释 + 晶体堆积重合); 内部基准曾以 189/120 aa 长度变体运行, 不构成本任务约束"
+    },
+    {
+      "index": 12,
+      "name": "IL-17A",
+      "pdb_id": "4HSA",
+      "files": {
+        "target_fasta": "4HSA.fasta",
+        "target_pdb": "4HSA.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/add/4HSA.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/add/4HSA.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "4HSA_1", "fasta_length": 122, "structure_observed": "auth 17-131 (104 残基)"}
+      ],
+      "removed_chains": ["PDB 链 B/D/E (IL-17A 同源 protomer, 背景)", "PDB 链 C/F (IL-17RA, 天然受体, 背景)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 85, "residue": "E", "pdb_auth": 95, "hotspot_id": "A:E85"},
+        {"task_chain": "A", "fasta_index": 84, "residue": "Q", "pdb_auth": 94, "hotspot_id": "A:Q84"},
+        {"task_chain": "A", "fasta_index": 106, "residue": "L", "pdb_auth": 116, "hotspot_id": "A:L106"}
+      ],
+      "binder_length": null,
+      "notes": "单链 A (IL-17A 构建体 UniProt 34-155 + N68D/C129S, auth = SEQRES 序号 + 10); 热点=受体面 (IL-17RA 界面, Y85/H86 有突变双验证); 二聚体面语义不同不入热点; 内部基准长度变体不构成约束"
+    },
+    {
+      "index": 13,
+      "name": "Der-f21",
+      "pdb_id": "5YNY",
+      "files": {
+        "target_fasta": "5YNY.fasta",
+        "target_pdb": "5YNY.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/add/5YNY.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/add/5YNY.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "5YNY_1", "fasta_length": 128, "structure_observed": "auth 3-117 (115 残基)"}
+      ],
+      "removed_chains": ["PDB 链 B/C/D (同源 protomer, 背景)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 24, "residue": "F", "pdb_auth": 15, "hotspot_id": "A:F24"},
+        {"task_chain": "A", "fasta_index": 22, "residue": "N", "pdb_auth": 13, "hotspot_id": "A:N22"},
+        {"task_chain": "A", "fasta_index": 14, "residue": "R", "pdb_auth": 5, "hotspot_id": "A:R14"}
+      ],
+      "binder_length": null,
+      "notes": "单链 A (尘螨过敏原 Der f 21); 热点=AU (不对称单元) 二聚体面; 另一暴露堆积面不入热点; 内部基准长度变体不构成约束"
+    },
+    {
+      "index": 14,
+      "name": "Der-f7",
+      "pdb_id": "3UV1",
+      "files": {
+        "target_fasta": "3UV1.fasta",
+        "target_pdb": "3UV1.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/add/3UV1.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/add/3UV1.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "A", "fasta_record": "3UV1_1", "fasta_length": 196, "structure_observed": "auth 6-195 (184 ATOM 残基; 另含 6 个 MSE 硒代甲硫氨酸 HETATM, 聚合体真实长度 190)"}
+      ],
+      "removed_chains": ["PDB 链 B (同源 protomer, 背景)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 147, "residue": "N", "pdb_auth": 147, "hotspot_id": "A:N147"},
+        {"task_chain": "A", "fasta_index": 119, "residue": "Q", "pdb_auth": 119, "hotspot_id": "A:Q119"},
+        {"task_chain": "A", "fasta_index": 146, "residue": "A", "pdb_auth": 146, "hotspot_id": "A:A146"}
+      ],
+      "binder_length": null,
+      "notes": "单链 A (尘螨过敏原 Der f 7); 热点=AU 二聚体面; 堆积小面 (E79/G80) 不入热点; MSE 注记: 结构感知方法解析含 MSE 完整聚合物时链内位置/索引以 190 残基列表为准, auth 编号不受影响; 内部基准长度变体不构成约束"
+    },
+    {
+      "index": 15,
+      "name": "IFNAR2",
+      "pdb_id": "2LAG",
+      "files": {
+        "target_fasta": "2LAG.fasta",
+        "target_pdb": "2LAG.pdb",
+        "source_fasta": "/home/taoyr/projects/benchmark/data/add/2LAG.fasta",
+        "source_pdb": "/home/taoyr/projects/benchmark/data/add/2LAG.pdb"
+      },
+      "target_chains": [
+        {"task_chain": "A", "pdb_chain": "B", "fasta_record": "2LAG_1", "fasta_length": 212, "structure_observed": "auth 1-212 (212 残基, NMR MODEL 1)"}
+      ],
+      "removed_chains": ["PDB 链 A (IFN-α2, 天然配体, 仅背景)"],
+      "hotspots": [
+        {"task_chain": "A", "fasta_index": 49, "residue": "P", "pdb_auth": 49, "hotspot_id": "A:P49"},
+        {"task_chain": "A", "fasta_index": 48, "residue": "K", "pdb_auth": 48, "hotspot_id": "A:K48"},
+        {"task_chain": "A", "fasta_index": 46, "residue": "M", "pdb_auth": 46, "hotspot_id": "A:M46"}
+      ],
+      "binder_length": null,
+      "notes": "单链 B (IFNAR2, NMR 结构 MODEL 1, 无晶体堆积); 热点=IFN-α2 结合面 (crop 1-103); Q136/S188/H187 亦为真实界面残基但在 crop 之外未列入热点; 内部基准长度变体不构成约束"
+    }
+  ]
+}

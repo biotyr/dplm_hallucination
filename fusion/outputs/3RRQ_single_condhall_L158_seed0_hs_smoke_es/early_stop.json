@@ -1,0 +1,706 @@
+{
+  "config": {
+    "keys": [
+      "total_loss"
+    ],
+    "window": 2,
+    "rel_delta": 1e-09,
+    "abs_delta": null,
+    "patience": 1,
+    "min_steps": 5
+  },
+  "enabled": true,
+  "stopped_early": false,
+  "stop_reason": null,
+  "n_steps_executed": 60,
+  "decisions": [
+    {
+      "step": 1,
+      "checked": false
+    },
+    {
+      "step": 2,
+      "checked": false
+    },
+    {
+      "step": 3,
+      "checked": false
+    },
+    {
+      "step": 4,
+      "checked": false
+    },
+    {
+      "step": 5,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.125884,
+          "rel": 0.031921
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 6,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -1.162709,
+          "rel": -0.278956
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 7,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -1.552841,
+          "rel": -0.381579
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 8,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.505378,
+          "rel": -0.168159
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 9,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.235826,
+          "rel": -0.093706
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 10,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.216106,
+          "rel": -0.086443
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 11,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.458339,
+          "rel": -0.200951
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 12,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.353827,
+          "rel": -0.154924
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 13,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.016459,
+          "rel": -0.009031
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 14,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.256746,
+          "rel": -0.133026
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 15,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.038498,
+          "rel": -0.021316
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 16,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.140002,
+          "rel": 0.083668
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 17,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.068292,
+          "rel": 0.038637
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 18,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.048666,
+          "rel": -0.026838
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 19,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.047589,
+          "rel": 0.025922
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 20,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.503995,
+          "rel": 0.285607
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 21,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.305771,
+          "rel": 0.162348
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 22,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.350067,
+          "rel": -0.154307
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 23,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.051703,
+          "rel": -0.023617
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 24,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.097329,
+          "rel": 0.05073
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 25,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.428395,
+          "rel": -0.200419
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 26,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.350396,
+          "rel": -0.173816
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 27,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.048175,
+          "rel": 0.028187
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 28,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.002714,
+          "rel": 0.00163
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 29,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.18507,
+          "rel": -0.105317
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 30,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.037297,
+          "rel": -0.022357
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 31,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.058648,
+          "rel": 0.037303
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 32,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.05556,
+          "rel": -0.034067
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 33,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.177467,
+          "rel": -0.108818
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 34,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.098897,
+          "rel": -0.062777
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 35,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.081333,
+          "rel": 0.055961
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 36,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.113139,
+          "rel": 0.076628
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 37,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.041744,
+          "rel": 0.0272
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 38,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.114856,
+          "rel": -0.072255
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 39,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.164802,
+          "rel": -0.104539
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 40,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.150679,
+          "rel": -0.102173
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 41,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.00291,
+          "rel": -0.002061
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 42,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.125357,
+          "rel": 0.094675
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 43,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.172942,
+          "rel": 0.122762
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 44,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.167008,
+          "rel": 0.115224
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 45,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.17516,
+          "rel": -0.110742
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 46,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.207886,
+          "rel": -0.128608
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 47,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.098639,
+          "rel": 0.070129
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 48,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.270782,
+          "rel": 0.192243
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 49,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.207159,
+          "rel": 0.137631
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 50,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.09841,
+          "rel": -0.058601
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 51,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.10053,
+          "rel": -0.058709
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 52,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.064798,
+          "rel": 0.040988
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 53,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.007843,
+          "rel": -0.004866
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 54,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.041753,
+          "rel": 0.025371
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 55,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.04132,
+          "rel": 0.025761
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 56,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.165455,
+          "rel": -0.098049
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 57,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.139938,
+          "rel": -0.085054
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 58,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.007733,
+          "rel": -0.005081
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 59,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.264059,
+          "rel": 0.175414
+        }
+      },
+      "stable": false,
+      "streak": 0
+    },
+    {
+      "step": 60,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": 0.253526,
+          "rel": 0.167424
+        }
+      },
+      "stable": false,
+      "streak": 0
+    }
+  ]
+}

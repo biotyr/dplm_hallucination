@@ -1,0 +1,13 @@
+/home/taoyr/anaconda3/envs/esmbind/lib/python3.12/site-packages/transformer_engine/__init__.py:59: RuntimeWarning: Detected a Jax installation but could not find the shared object file for the Transformer Engine Jax extension library. If this is not intentional, please reinstall Transformer Engine with `pip install transformer_engine[jax]` or build from source with `NVTE_FRAMEWORK=jax`.
+  warnings.warn(
+🚨 No checkpoint found for ESMCForSequenceClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+🚨 No checkpoint found for ESMCForTokenClassification.forward. Please add a `checkpoint` arg to `auto_docstring` or add one in ESMCConfig's docstring
+[fold] data/ 预设 3RRQ_single: 链序 ['A']
+[fold] hero=ESMFold2-Experimental-Cutoff2025 loops=3 sampling=200 seed=0 jobs=1 -> /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/structures
+
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 78.18it/s]
+[fold] step0042 (binder 158 aa) 来源 /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/phase1/3RRQ_single_inline_seed0_hs_p1/captured_state.pt ...
+Loading CCD dictionary from /home/taoyr/.cache/huggingface/hub/models--biohub--ESMFold2/snapshots/8fc3ff471022fdce52c77030685eb775de0c00a3/ccd.pkl
+[fold] step0042: iPTM=0.8048 pair=0.5185 ipSAE=0.6942 -> 3RRQ_single__step0042.pdb
+[fold] 完成 1 个复合物, 用时 22s

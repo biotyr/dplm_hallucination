@@ -1,0 +1,40 @@
+[
+  {
+    "is_antibody": false,
+    "critic_name": "ESMFold2-Experimental-Cutoff2025",
+    "is_scaling_critic": false,
+    "batch_idx": 0,
+    "designed_sequence": "WNPPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDCRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKLQIKESLRAELRVTERRAEVPTAHPSPSP|KWATPDRTSELGPFQQSQQRGTTKNTNSNEENRKKWMDLLEIILILIQWLFMAVWRKGKRLGDIAIILNILPRILKNSPNPRDLPDLPNHIGFSIAFFYAWIEIMRMFGDRNPPPPKQNSAKSYHHGNIKRSGDPGAHGNPTHFNPHTQGSNFRMWPN",
+    "final_loss": 8.499958038330078,
+    "iptm": 0.0986279770731926,
+    "ptm": 0.4233796000480652,
+    "pair_chains_iptm": 0.0835583359003067,
+    "pair_chains_iptm_detail": {
+      "merged_t2b": 0.0835583359003067,
+      "merged_b2t": 0.05473091080784798,
+      "chains": {
+        "A": {
+          "t2b": 0.0835583359003067,
+          "b2t": 0.05473091080784798
+        }
+      }
+    },
+    "ipsae": 0.0055434420224827075,
+    "ipsae_detail": {
+      "ipsae_t2b": 0.0055434420224827075,
+      "ipsae_b2t": 0.0,
+      "anchor_t2b": 102,
+      "n0res_at_anchor": 1,
+      "chains": {
+        "A": {
+          "t2b": 0.0055434420224827075,
+          "b2t": 0.0
+        }
+      }
+    },
+    "fold_rescue_events": [],
+    "distogram_iptm_proxy": 0.34429315009739103,
+    "cdr_distogram_iptm_proxy": NaN,
+    "annotated_pdb_saved": true
+  }
+]

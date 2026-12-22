@@ -1,0 +1,56 @@
+{
+  "config": {
+    "keys": [
+      "total_loss"
+    ],
+    "window": 2,
+    "rel_delta": 100.0,
+    "abs_delta": null,
+    "patience": 1,
+    "min_steps": 5
+  },
+  "enabled": true,
+  "stopped_early": true,
+  "stop_reason": {
+    "step": 5,
+    "deltas": {
+      "total_loss": {
+        "abs": -0.189105,
+        "rel": -0.048593
+      }
+    },
+    "streak": 1
+  },
+  "n_steps_executed": 5,
+  "decisions": [
+    {
+      "step": 1,
+      "checked": false
+    },
+    {
+      "step": 2,
+      "checked": false
+    },
+    {
+      "step": 3,
+      "checked": false
+    },
+    {
+      "step": 4,
+      "checked": false
+    },
+    {
+      "step": 5,
+      "checked": true,
+      "deltas": {
+        "total_loss": {
+          "abs": -0.189105,
+          "rel": -0.048593
+        }
+      },
+      "stable": true,
+      "streak": 1,
+      "trigger": true
+    }
+  ]
+}

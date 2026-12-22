@@ -1,0 +1,55 @@
+[
+  {
+    "is_antibody": false,
+    "critic_name": "ESMFold2-Experimental-Cutoff2025",
+    "is_scaling_critic": false,
+    "batch_idx": 0,
+    "designed_sequence": "WNPPTFSPALLVVTEGDNATFTCSFSNTSESFVLNWYRMSPSNQTDKLAAFPEDRSQPGQDCRFRVTQLPNGRDFHMSVVRARRNDSGTYLCGAISLAPKLQIKESLRAELRVTERRAEVPTAHPSPSP|GKLLVYYVKKFIKKVKEFIKNMKKGLKTIPKGKRYHYEFESIVFALEGDLKRIERNFKKLYAAVEEKEALEKAGKLTPEQEEELVAKIVKYLKKILKYAADVENVFEFLEEFAKNNPNLESAKKMMELKDEIRYYIKKLKKEYKELKKELKELRKKNN",
+    "final_loss": 3.5749855041503906,
+    "iptm": 0.8690130710601807,
+    "ptm": 0.8911965489387512,
+    "pair_chains_iptm": 0.6107629537582397,
+    "pair_chains_iptm_detail": {
+      "merged_t2b": 0.6107629537582397,
+      "merged_b2t": 0.6762861609458923,
+      "chains": {
+        "A": {
+          "t2b": 0.6107629537582397,
+          "b2t": 0.6762861609458923
+        }
+      }
+    },
+    "ipsae": 0.8036885605979904,
+    "ipsae_detail": {
+      "ipsae_t2b": 0.8036885605979904,
+      "ipsae_b2t": 0.8102436972301047,
+      "anchor_t2b": 95,
+      "n0res_at_anchor": 158,
+      "chains": {
+        "A": {
+          "t2b": 0.8036885605979904,
+          "b2t": 0.8102436972301047
+        }
+      }
+    },
+    "fold_rescue_events": [
+      {
+        "step": 25,
+        "event": "p1_checkpoint",
+        "intra_last5_mean": 2.837
+      },
+      {
+        "step": 35,
+        "event": "p1_checkpoint",
+        "intra_last5_mean": 1.746
+      },
+      {
+        "step": 35,
+        "event": "stay_phase1"
+      }
+    ],
+    "distogram_iptm_proxy": 0.8231578495717207,
+    "cdr_distogram_iptm_proxy": NaN,
+    "annotated_pdb_saved": true
+  }
+]

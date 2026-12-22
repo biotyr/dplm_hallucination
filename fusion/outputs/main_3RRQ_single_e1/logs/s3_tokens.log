@@ -1,0 +1,18 @@
+/home/taoyr/anaconda3/envs/dplm/lib/python3.9/site-packages/lightning_fabric/__init__.py:40: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2026-12-09 16:07:21,953] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+/home/taoyr/anaconda3/envs/dplm/lib/python3.9/site-packages/esm/pretrained.py:215: UserWarning: Regression weights not found, predicting contacts will not produce correct results.
+  warnings.warn(
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m Please specify the CUTLASS repo directory as environment variable $CUTLASS_PATH
+[93m [WARNING] [0m sparse_attn requires a torch version >= 1.5 and < 2.0 but detected 2.2
+[93m [WARNING] [0m using untested triton version (2.2.0), only 1.0.0 is known to be compatible
+[pdb2tok] 3RRQ_single__step0042.pdb 链: [{'chain': 'A', 'n_residues': 129}, {'chain': 'B', 'n_residues': 158}]
+[pdb2tok] --chain last -> 链 B
+[pdb2tok] 已抽出链 B -> 3RRQ_single__step0042_4sv5kixx.pdb (临时文件)
+Restored from "airkingbd/struct_tokenizer" with 0 missing and 0 unexpected keys
+[pdb2tok] roundtrip CA RMSD = 0.892 Å (LFQ 重建量级参考: ~1.3-2.0)
+[pdb2tok] token FASTA -> /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/structures/binder.tokens.fasta
+[pdb2tok] 158 残基 -> tokens, 头部: 2968,7572,7408,3736,3196,6812,6456,6329... (词表 id 3004..)
+[pdb2tok] JSON -> /home/taoyr/projects/dplm-hallucination/fusion/outputs/main_3RRQ_single_e1/structures/binder.tokens.json  (3.8s)

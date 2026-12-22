@@ -1,0 +1,101 @@
+{
+  "args": {
+    "init_probs_pt": "outputs/3RRQ_cond_step61.probs.pt",
+    "init_lane": 0,
+    "probs_key": "final_prob",
+    "probs_step": null,
+    "target_name": "3RRQ_single",
+    "target_sequence": null,
+    "target_hotspot_ids": null,
+    "no_hotspots": false,
+    "binder_sequence": null,
+    "is_antibody": "false",
+    "seed": 0,
+    "max_steps": 150,
+    "epitope_contact_distance": 12.0,
+    "epitope_weight": null,
+    "es_keys": [
+      "total_loss"
+    ],
+    "es_window": 10,
+    "es_rel_delta": null,
+    "es_abs_delta": null,
+    "es_patience": 2,
+    "es_min_steps": 30,
+    "hero_critics": null,
+    "no_patch_a": false,
+    "online": false,
+    "no_monitor": false,
+    "output_dir": "/home/taoyr/projects/dplm-hallucination/fusion/outputs",
+    "tag": "dplm_s61_full"
+  },
+  "mode": {
+    "optimizer": "pgd",
+    "inter_loss_mode": "auto->hotspot_neighborhood",
+    "fold_rescue": "auto->True",
+    "init_source": "outputs/3RRQ_cond_step61.probs.pt:final_prob",
+    "init_lane": 0,
+    "binder_len": 158,
+    "stopped_early": false,
+    "n_steps": 150,
+    "early_stop_cfg": {
+      "keys": [
+        "total_loss"
+      ],
+      "window": 10,
+      "rel_delta": null,
+      "abs_delta": null,
+      "patience": 2,
+      "min_steps": 30
+    },
+    "engine_tail_best": {
+      "sequence": "MEELIAQTGALIAIVNAFITEMKNALAAIPKGSSEYEALQSKVLRVEGDLAKPEEIVENLTNLVAAREKLAELGLFPDNVQYVLNREYEKNLKGLDEFAAQLKNIRPIMKEFHEKNPDSQAGKLMAELDANVAKWATTRKGVEAKVKANLAAYKAARA",
+      "iptm": 0.8473421931266785,
+      "pair_chains_iptm": 0.5486764907836914,
+      "ipsae": 0.7692390390364424,
+      "note": "引擎尾窗 (最后 20 步) iPTM 择优 + Hero Critic 终评"
+    }
+  },
+  "recipe_source": "refrepos/esmfold2-hallucination 配方 (同 run_halluc); 钩子: 初始单纯形注入 + LossMonitor + 早停信号",
+  "engine": {
+    "path": "/home/taoyr/projects/dplm-hallucination/refrepos/esmfold2-hallucination",
+    "source_repo": "/home/taoyr/projects/pipeline",
+    "source_commit": "fd2cd23",
+    "md5": {
+      "esmcp/binder_design.py": "91fdb7aebe802fbf48de3c0280c7cbe0",
+      "ipsae.py": "545a1f7ad34f60a53d4f3086f6c177d0"
+    }
+  },
+  "elapsed_s": 354.102587223053,
+  "final_fold": {
+    "iptm": 0.848023533821106,
+    "ptm": 0.8777984976768494,
+    "pair_chains_iptm": 0.5535483360290527,
+    "pair_chains_iptm_detail": {
+      "merged_t2b": 0.5535483360290527,
+      "merged_b2t": 0.6545335650444031,
+      "chains": {
+        "A": {
+          "t2b": 0.5535483360290527,
+          "b2t": 0.6545335650444031
+        }
+      }
+    },
+    "ipsae": 0.7717051459402826,
+    "ipsae_detail": {
+      "ipsae_t2b": 0.7717051459402826,
+      "ipsae_b2t": 0.7924252049148293,
+      "anchor_t2b": 94,
+      "n0res_at_anchor": 158,
+      "chains": {
+        "A": {
+          "t2b": 0.7717051459402826,
+          "b2t": 0.7924252049148293
+        }
+      }
+    },
+    "distogram_iptm_proxy": 0.7963334784393412,
+    "cdr_distogram_iptm_proxy": NaN
+  },
+  "final_sequence": "MEELIAQTGALIAIVNAFITEMKNGLAAIPKGSSEYEALQSKVLRVEGDLAKPEEIVEELTNLVAAREELAEIGEFSDSVQYVLNRQYAKNLKGLDEFAAQLKNIRPIMKEFHEKNPDSQAGKLMAELDANVAKWATTKKGAEAKVKANLAAYKAAHA"
+}

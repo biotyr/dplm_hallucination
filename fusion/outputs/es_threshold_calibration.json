@@ -1,0 +1,660 @@
+{
+  "trajectory": "outputs/3RRQ_single_condhall_L158_seed0_hs_dplm_s61_full",
+  "final_total": 1.6050959825515747,
+  "min_total": 1.497214436531067,
+  "min_total_at": 134,
+  "tail_iptm_mean_129_149": 0.8172,
+  "step60_run_iptm": 0.82,
+  "step150_run_iptm_final_fold": 0.848,
+  "note": "单轨迹单候选; 触发步模拟用真实 ES 逻辑 (patience 连续检查点); give_up_loss = 触发步 total - 终态 total (正=放弃的后续降幅)",
+  "grid": [
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": 43,
+      "total_at_trigger": 3.801069498062134,
+      "give_up_loss": 2.196
+    },
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 46,
+      "total_at_trigger": 3.815211296081543,
+      "give_up_loss": 2.21
+    },
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "total",
+      "window": 5,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 39,
+      "total_at_trigger": 4.381833553314209,
+      "give_up_loss": 2.777
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": 67,
+      "total_at_trigger": 3.564175844192505,
+      "give_up_loss": 1.959
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": 68,
+      "total_at_trigger": 2.6646220684051514,
+      "give_up_loss": 1.06
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 46,
+      "total_at_trigger": 3.815211296081543,
+      "give_up_loss": 2.21
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": 68,
+      "total_at_trigger": 2.6646220684051514,
+      "give_up_loss": 1.06
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 46,
+      "total_at_trigger": 3.815211296081543,
+      "give_up_loss": 2.21
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 47,
+      "total_at_trigger": 4.092979431152344,
+      "give_up_loss": 2.488
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "total",
+      "window": 10,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 33,
+      "total_at_trigger": 4.725693702697754,
+      "give_up_loss": 3.121
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": 32,
+      "total_at_trigger": 2.855489730834961,
+      "give_up_loss": 1.25
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 32,
+      "total_at_trigger": 2.855489730834961,
+      "give_up_loss": 1.25
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 31,
+      "total_at_trigger": 3.2830491065979004,
+      "give_up_loss": 1.678
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "total",
+      "window": 15,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 31,
+      "total_at_trigger": 3.2830491065979004,
+      "give_up_loss": 1.678
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 120,
+      "total_at_trigger": 1.7123568058013916,
+      "give_up_loss": 0.107
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": 137,
+      "total_at_trigger": 1.8173320293426514,
+      "give_up_loss": 0.212
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 38,
+      "total_at_trigger": 3.5335652828216553,
+      "give_up_loss": 1.928
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 134,
+      "total_at_trigger": 1.6202938556671143,
+      "give_up_loss": 0.015
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 5,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 39,
+      "total_at_trigger": 4.381833553314209,
+      "give_up_loss": 2.777
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 142,
+      "total_at_trigger": 1.7255852222442627,
+      "give_up_loss": 0.12
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": 143,
+      "total_at_trigger": 1.5567917823791504,
+      "give_up_loss": -0.048
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 71,
+      "total_at_trigger": 2.5915584564208984,
+      "give_up_loss": 0.986
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 72,
+      "total_at_trigger": 2.411846876144409,
+      "give_up_loss": 0.807
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 67,
+      "total_at_trigger": 3.564175844192505,
+      "give_up_loss": 1.959
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 10,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 68,
+      "total_at_trigger": 2.6646220684051514,
+      "give_up_loss": 1.06
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 79,
+      "total_at_trigger": 3.524381399154663,
+      "give_up_loss": 1.919
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 79,
+      "total_at_trigger": 3.524381399154663,
+      "give_up_loss": 1.919
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 80,
+      "total_at_trigger": 2.6492321491241455,
+      "give_up_loss": 1.044
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 77,
+      "total_at_trigger": 2.609311580657959,
+      "give_up_loss": 1.004
+    },
+    {
+      "keys": "intra+inter+plm",
+      "window": 15,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 78,
+      "total_at_trigger": 3.968160390853882,
+      "give_up_loss": 2.363
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 137,
+      "total_at_trigger": 1.8173320293426514,
+      "give_up_loss": 0.212
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 47,
+      "total_at_trigger": 4.092979431152344,
+      "give_up_loss": 2.488
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 134,
+      "total_at_trigger": 1.6202938556671143,
+      "give_up_loss": 0.015
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 30,
+      "total_at_trigger": 4.241490364074707,
+      "give_up_loss": 2.636
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 5,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 39,
+      "total_at_trigger": 4.381833553314209,
+      "give_up_loss": 2.777
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 142,
+      "total_at_trigger": 1.7255852222442627,
+      "give_up_loss": 0.12
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": 143,
+      "total_at_trigger": 1.5567917823791504,
+      "give_up_loss": -0.048
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 71,
+      "total_at_trigger": 2.5915584564208984,
+      "give_up_loss": 0.986
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 72,
+      "total_at_trigger": 2.411846876144409,
+      "give_up_loss": 0.807
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 67,
+      "total_at_trigger": 3.564175844192505,
+      "give_up_loss": 1.959
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 10,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 68,
+      "total_at_trigger": 2.6646220684051514,
+      "give_up_loss": 1.06
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.01,
+      "patience": 1,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.01,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.02,
+      "patience": 1,
+      "trigger_step": 150,
+      "total_at_trigger": 1.6050959825515747,
+      "give_up_loss": 0.0
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.02,
+      "patience": 2,
+      "trigger_step": null,
+      "total_at_trigger": null,
+      "give_up_loss": null
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.05,
+      "patience": 1,
+      "trigger_step": 79,
+      "total_at_trigger": 3.524381399154663,
+      "give_up_loss": 1.919
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.05,
+      "patience": 2,
+      "trigger_step": 148,
+      "total_at_trigger": 1.5939860343933105,
+      "give_up_loss": -0.011
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.1,
+      "patience": 1,
+      "trigger_step": 77,
+      "total_at_trigger": 2.609311580657959,
+      "give_up_loss": 1.004
+    },
+    {
+      "keys": "total+intra+inter",
+      "window": 15,
+      "rel_delta": 0.1,
+      "patience": 2,
+      "trigger_step": 78,
+      "total_at_trigger": 3.968160390853882,
+      "give_up_loss": 2.363
+    }
+  ]
+}
